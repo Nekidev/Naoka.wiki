@@ -1,1 +1,1 @@
-[Download](/releases) - Made by [Nekidev](https://nyeki.dev)
+[Download](/releases) - [Nekidev](https://nyeki.dev)
