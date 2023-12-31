@@ -12,6 +12,9 @@ If there is a site that Naoka doesn't support and that you'd like to see added, 
 ### Fixing Bugs
 If you found a bug, you can help making a PR with a patch.
 
+### Translations
+Another great way to help is adding support for new languages. You don't need to completely translate the app, you can start adding support for another language. Messages that haven't been translated yet will probably be added by someone else in the future.
+
 ### Donations
 Making an economic contribution helps me 
 
