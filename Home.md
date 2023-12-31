@@ -16,7 +16,7 @@ If you found a bug, you can help making a PR with a patch.
 Another great way to help is adding support for new languages. You don't need to completely translate the app, you can start adding support for another language. Messages that haven't been translated yet will probably be added by someone else in the future.
 
 ### Donations
-Making an economic contribution helps me 
+If you enjoy the app, find it useful, and/or want to help me with the development of it, you can make a donation in my [ko-fi](https://ko-fi.com/nekidev) page. I greatly appreciate all donations!
 
 ## DB Errors
 Naoka is not affiliated with any of the sites/providers that you can use in the app. If you find incorrect DB data you should contact them instead, as we aren't able to change the media data displayed in the app.
