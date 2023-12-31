@@ -1,1 +1,0 @@
-Welcome to the Naoka wiki! Here you'll find FAQs, bugs, documentation, and pretty much everything about the app.
