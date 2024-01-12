@@ -1,1 +1,1 @@
-[Download](/releases) - [Nekidev](https://nyeki.dev)
+[Download](/Nekidev/Naoka/releases) - [Nekidev](https://nyeki.dev)
